@@ -1,0 +1,81 @@
+{
+  "username": "Abdelilah-Ajjouqa",
+  "header": {
+    "name": "ABDELILAH",
+    "role": "Full stack developer",
+    "tagline": "Intern full stack dev @ Tython · Next.js, NestJS, Flutter",
+    "location": "Morocco"
+  },
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": { "left": 0, "top": 0, "size": 736 },
+    "skipWall": false,
+    "include": [
+      { "type": "ellipse", "cx": 370, "cy": 314, "rx": 147, "ry": 147 },
+      { "type": "ellipse", "cx": 372, "cy": 758, "rx": 258, "ry": 258 }
+    ],
+    "exclude": []
+  },
+  "about": [
+    { "msg": "full stack intern at Tython, shipping features end to end", "when": "today" },
+    { "msg": "building MangaHour, a Flutter manga reader with offline cache", "when": "this month" },
+    { "msg": "GEDPro: an applicant tracking system in NestJS + Next.js", "when": "Nov 2026" },
+    { "msg": "shipped the ISATHLET mobile app at AthletiPro (Flutter + NestJS)", "when": "Jul 2026" },
+    { "msg": "built a booking flow, search to payment, at Markoub.ma", "when": "Jul 2025" },
+    { "msg": "init: full stack web development at YouCode, UM6P", "when": "2024" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Vue.js", "icon": "vuedotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "MangaHour",
+      "url": "https://github.com/Abdelilah-Ajjouqa/MangaHour",
+      "description": "Mobile manga reader built with Clean Architecture and BLoC, with offline caching and fast high-res image rendering.",
+      "language": "Dart",
+      "tags": ["flutter", "bloc", "dio"]
+    },
+    {
+      "name": "GEDPro",
+      "url": "https://github.com/Abdelilah-Ajjouqa/gedpro_2",
+      "description": "Applicant tracking system: hiring pipelines, candidates, interviews, documents and reports in one workspace.",
+      "language": "TypeScript",
+      "tags": ["nestjs", "next.js", "postgres"]
+    },
+    {
+      "name": "Ticketa",
+      "url": "https://github.com/Abdelilah-Ajjouqa/Ticketa",
+      "description": "Role-based event ticketing platform where admins run events and participants book their seats.",
+      "language": "TypeScript",
+      "tags": ["nestjs", "next.js", "mongodb"]
+    },
+    {
+      "name": "Darna",
+      "url": "https://github.com/Abdelilah-Ajjouqa/Darna",
+      "description": "Real estate platform to buy, sell or rent properties, with real-time chat and smart price estimation.",
+      "language": "TypeScript",
+      "tags": ["express", "mongodb", "langchain"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/Abdelilah-Ajjouqa", "sub": "Abdelilah-Ajjouqa" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/abdelilah-ajjouqa-17b9502a7/", "sub": "abdelilah-ajjouqa" },
+    { "name": "Portfolio", "icon": "globe", "url": "https://www.abdelilahajjouqa.me", "sub": "abdelilahajjouqa.me" },
+    { "name": "Email", "icon": "mail", "url": "mailto:abdouajjouqa@gmail.com", "sub": "abdouajjouqa@gmail.com" }
+  ]
+}
