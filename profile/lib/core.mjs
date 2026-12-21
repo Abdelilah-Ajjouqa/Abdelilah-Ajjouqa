@@ -10,7 +10,7 @@ export const THEMES = {
   light: {
     name: 'light', mono: true,
     bg: '#FAFAFA', border: '#E4E4E7', text: '#0A0A0A', muted: '#6B6B70', tile: '#F3F3F4', other: '#D4D4D8',
-    levels: ['#EBEBEC', '#C9C9CC', '#9A9A9F', '#55555A', '#141414'],
+    levels: ['#EBEBEC', '#C4C4C8', '#8E8E93', '#505055', '#141414'],
     accent: '#0A0A0A',
     // 7 shades for the portrait, highlights -> shadows
     avatar: ['#D9D9DC', '#B8B8BC', '#96969B', '#75757A', '#525257', '#2E2E32', '#0A0A0A'],
