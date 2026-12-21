@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub stats: 1,138 commits, 87 PRs, 1 issues, 13 stars, 38 repos" src="profile/cards/stats-dark.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub stats: 1,140 commits, 87 PRs, 1 issues, 13 stars, 38 repos" src="profile/cards/stats-dark.svg" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Languages: TypeScript 43%, PHP 15%, Blade 11%, JavaScript 10%, Other 21%" src="profile/cards/languages-dark.svg" width="49%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="Contributions: 468 in the past year. Current streak 1 day, longest streak 13 days (Sep 12 – Sep 24)." src="profile/cards/streak-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="Contributions: 470 in the past year. Current streak 2 days, longest streak 13 days (Sep 12 – Sep 24)." src="profile/cards/streak-dark.svg" width="100%"></picture>
 </p>
 
 <p align="center">
