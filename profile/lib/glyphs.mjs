@@ -49,7 +49,7 @@ export function icon(slug, x, y, size, t, against, contrastFn) {
   const si = BY_SLUG.get(slug);
   const s = size / 24;
   if (si) {
-    let fill = '#' + si.hex;
+    let fill = t.mono ? t.text : '#' + si.hex;
     if (contrastFn(fill, against) < 1.7) fill = t.text;
     return `<g transform="translate(${x} ${y}) scale(${s})"><path d="${si.path}" fill="${fill}"/></g>`;
   }

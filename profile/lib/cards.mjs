@@ -200,7 +200,9 @@ export function languages({ data }, t) {
   let left = 100 - parts.reduce((a, p) => a + p.n, 0);
   [...parts].sort((a, b) => (b.v - b.n) - (a.v - a.n)).forEach((p) => left-- > 0 && p.n++);
   parts = parts.filter((p) => p.n > 0);
-  const colors = [t.levels[3], t.levels[t.name === 'dark' ? 4 : 2], t.levels[t.name === 'dark' ? 2 : 4], t.levels[1], t.border];
+  const colors = t.mono
+    ? [t.levels[4], t.levels[3], t.levels[2], t.levels[1]] // biggest language = strongest shade
+    : [t.levels[3], t.levels[t.name === 'dark' ? 4 : 2], t.levels[t.name === 'dark' ? 2 : 4], t.levels[1], t.border];
   parts.forEach((p, i) => (p.color = p.name === "Other" ? t.other : colors[i]));
 
   let body = cardTitle(t, 40, 48, 'languages', 'linguist --breakdown');
@@ -266,6 +268,8 @@ export function streak({ data }, t) {
   ['Mon', 'Wed', 'Fri'].forEach((l, k) =>
     (body += `<text x="40" y="${y0 + (k * 2 + 1) * p + 10}" font-size="11" class="m">${l}</text>`));
   let lastMonth = -1, lastLabelW = -9, cellsSvg = '', hi = '';
+  // mono: dim the year so the streak reads as the only solid squares
+  const hiStyle = t.mono ? `fill="${accent(t)}"` : `fill="${t.levels[3]}" stroke="${t.glow}" stroke-width="1.3"`;
   const inLongest = (iso) => longest.len && iso >= longest.start && iso <= longest.end;
   const stepS = longest.len ? Math.min(0.09, 3.2 / longest.len) : 0;
   let hiIdx = 0, maxW = 0;
@@ -283,17 +287,19 @@ export function streak({ data }, t) {
     }
     cellsSvg += `<rect class="cf ${D(0.1 + w * 0.014)}" x="${x}" y="${y}" width="${cs}" height="${cs}" rx="2.5" fill="${t.levels[d.level]}"/>`;
     if (inLongest(d.date)) {
-      hi += `<rect class="sk tb ${D(1.0 + hiIdx * stepS)}" x="${x}" y="${y}" width="${cs}" height="${cs}" rx="2.5" fill="${t.levels[3]}" stroke="${t.glow}" stroke-width="1.3"/>`;
+      hi += `<rect class="sk tb ${D(1.0 + hiIdx * stepS)}" x="${x}" y="${y}" width="${cs}" height="${cs}" rx="2.5" ${hiStyle}/>`;
       hiIdx++;
     }
   });
-  body += cellsSvg + hi;
+  body += (t.mono ? `<g opacity=".42">${cellsSvg}</g>` : cellsSvg) + hi;
   // legend under the graph
   const ly = y0 + 7 * p + 22, lx = x0 + (maxW + 1) * p - 5 * p - 70;
-  body += `<rect x="${x0}" y="${ly}" width="${cs}" height="${cs}" rx="2.5" fill="${t.levels[3]}" stroke="${t.glow}" stroke-width="1.3"/>` +
+  body += `<rect x="${x0}" y="${ly}" width="${cs}" height="${cs}" rx="2.5" ${hiStyle}/>` +
     `<text x="${x0 + 20}" y="${ly + 10}" font-size="11" class="m">longest streak</text>` +
     `<text x="${lx}" y="${ly + 10}" font-size="11" class="m">Less</text>` +
+    `<g opacity="${t.mono ? 0.42 : 1}">` +
     t.levels.map((c, k) => `<rect x="${lx + 36 + k * p}" y="${ly}" width="${cs}" height="${cs}" rx="2.5" fill="${c}"/>`).join('') +
+    `</g>` +
     `<text x="${lx + 36 + 5 * p + 6}" y="${ly + 10}" font-size="11" class="m">More</text>`;
 
   // numbers on the right
@@ -350,7 +356,7 @@ export function project(p, idx, config, t) {
     body += `<g class="fd tb ${D(0.55 + i * 0.1)}"><text x="40" y="${92 + i * 21}" font-size="13" class="m">${esc(ln)}</text></g>`;
   });
   const by = 168;
-  const lc = p.color ?? LANG_COLORS[p.language] ?? t.muted;
+  const lc = t.mono ? t.muted : p.color ?? LANG_COLORS[p.language] ?? t.muted;
   let x = 40;
   body += `<g class="fd tb ${D(0.9)}"><circle cx="${x + 6}" cy="${by - 4}" r="6" fill="${lc}"/><text x="${x + 18}" y="${by}" font-size="12">${esc(p.language)}</text></g>`;
   x += 18 + textWidth(p.language, 12) + 18;

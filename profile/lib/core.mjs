@@ -5,25 +5,29 @@ import subsetFont from 'subset-font';
 
 // ---------- themes ----------
 export const THEMES = {
+  // Monochrome "graphite": ink on paper in light mode, chalk on black in dark mode.
+  // mono: logos and language dots are drawn in greyscale too.
   light: {
-    name: 'light',
-    bg: '#FBF3EC', border: '#EAD3CC', text: '#1E0B0C', muted: '#7A5E5A', tile: '#F6E8E2', other: '#DCC7C1',
-    levels: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
-    // 7 shades for the portrait, light skin -> dark hair
-    avatar: ['#F5B6AE', '#F1978E', '#EC776D', '#E5474A', '#E1141A', '#B50E14', '#8A0A0E'],
-    glow: '#1E0B0C',
-    shine: 0.55,
+    name: 'light', mono: true,
+    bg: '#FAFAFA', border: '#E4E4E7', text: '#0A0A0A', muted: '#6B6B70', tile: '#F3F3F4', other: '#D4D4D8',
+    levels: ['#EBEBEC', '#C9C9CC', '#9A9A9F', '#55555A', '#141414'],
+    accent: '#0A0A0A',
+    // 7 shades for the portrait, highlights -> shadows
+    avatar: ['#D9D9DC', '#B8B8BC', '#96969B', '#75757A', '#525257', '#2E2E32', '#0A0A0A'],
+    glow: '#FAFAFA',
+    shine: 0.6,
   },
   dark: {
-    name: 'dark',
-    bg: '#140A0B', border: '#2E1A1C', text: '#FBF3EC', muted: '#A98F8B', tile: '#1C0F10', other: '#4A3436',
-    levels: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    avatar: ['#4A0C10', '#7A1016', '#B0141B', '#E1141A', '#FF5A5E', '#FF9A98', '#FFD3CF'],
-    glow: '#FFD3CF',
-    shine: 0.5,
+    name: 'dark', mono: true,
+    bg: '#0A0A0A', border: '#262628', text: '#FAFAFA', muted: '#A1A1A6', tile: '#121213', other: '#3F3F44',
+    levels: ['#1A1A1C', '#3A3A3E', '#6B6B70', '#ABABB0', '#F5F5F5'],
+    accent: '#EDEDED',
+    avatar: ['#2A2A2D', '#444448', '#66666B', '#8A8A8F', '#B0B0B5', '#D6D6D9', '#FFFFFF'],
+    glow: '#0A0A0A',
+    shine: 0.55,
   },
 };
-export const accent = (t) => t.levels[3];
+export const accent = (t) => t.accent ?? t.levels[3];
 
 const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
 export function luminance(hex) {
