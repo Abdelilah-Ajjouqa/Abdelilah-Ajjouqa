@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="Contributions: 470 in the past year. Current streak 2 days, longest streak 13 days (Sep 12 – Sep 24)." src="profile/cards/streak-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="Contributions: 470 in the past year. Current streak 0 days, longest streak 13 days (Sep 12 – Sep 24)." src="profile/cards/streak-dark.svg" width="100%"></picture>
 </p>
 
 <p align="center">
